@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>User signup logins</h1>
+
+<div id="user_signup_logins">
+  <% @user_signup_logins.each do |user_signup_login| %>
+    <%= render user_signup_login %>
+    <p>
+      <%= link_to "Show this user signup login", user_signup_login %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New user signup login", new_user_signup_login_path %>

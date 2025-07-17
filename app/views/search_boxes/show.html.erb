@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @search_box %>
+
+<div>
+  <%= link_to "Edit this search box", edit_search_box_path(@search_box) %> |
+  <%= link_to "Back to search boxes", search_boxes_path %>
+
+  <%= button_to "Destroy this search box", @search_box, method: :delete %>
+</div>

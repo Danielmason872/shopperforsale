@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @user_signup_login %>
+
+<div>
+  <%= link_to "Edit this user signup login", edit_user_signup_login_path(@user_signup_login) %> |
+  <%= link_to "Back to user signup logins", user_signup_logins_path %>
+
+  <%= button_to "Destroy this user signup login", @user_signup_login, method: :delete %>
+</div>

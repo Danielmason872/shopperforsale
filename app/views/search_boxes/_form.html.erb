@@ -1,0 +1,17 @@
+<%= form_with(model: search_box) do |form| %>
+  <% if search_box.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(search_box.errors.count, "error") %> prohibited this search_box from being saved:</h2>
+
+      <ul>
+        <% search_box.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

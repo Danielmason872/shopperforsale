@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Search boxes</h1>
+
+<div id="search_boxes">
+  <% @search_boxes.each do |search_box| %>
+    <%= render search_box %>
+    <p>
+      <%= link_to "Show this search box", search_box %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New search box", new_search_box_path %>

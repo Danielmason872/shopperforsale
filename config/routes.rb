@@ -7,6 +7,19 @@
 # Visit http://www.pragmaticprogrammer.com/titles/rails6 for more book information.
 #---
 Rails.application.routes.draw do
+  resources :homepages
+  resources :filters
+  resources :catalogs
+  resources :user_signup_logins
+  resources :search_boxes
+  resources :home_pages
+  resources :sales_items
+  resources :item_pages
+  get 'admin/index'
+  get 'session/new'
+  get 'session/create'
+  get 'session/destroy'
+  resources :users
   resources :orders
   resources :line_items
   resources :carts

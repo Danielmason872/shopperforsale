@@ -1,0 +1,14 @@
+<p style="color: green"><%= notice %></p>
+
+<h1>Item pages</h1>
+
+<div id="item_pages">
+  <% @item_pages.each do |item_page| %>
+    <%= render item_page %>
+    <p>
+      <%= link_to "Show this item page", item_page %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New item page", new_item_page_path %>

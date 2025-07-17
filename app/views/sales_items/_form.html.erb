@@ -1,0 +1,17 @@
+<%= form_with(model: sales_item) do |form| %>
+  <% if sales_item.errors.any? %>
+    <div style="color: red">
+      <h2><%= pluralize(sales_item.errors.count, "error") %> prohibited this sales_item from being saved:</h2>
+
+      <ul>
+        <% sales_item.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>

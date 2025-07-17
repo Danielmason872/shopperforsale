@@ -1,0 +1,2 @@
+class UserSignupLogin < ApplicationRecord
+end

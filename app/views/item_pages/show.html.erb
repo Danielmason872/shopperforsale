@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @item_page %>
+
+<div>
+  <%= link_to "Edit this item page", edit_item_page_path(@item_page) %> |
+  <%= link_to "Back to item pages", item_pages_path %>
+
+  <%= button_to "Destroy this item page", @item_page, method: :delete %>
+</div>
